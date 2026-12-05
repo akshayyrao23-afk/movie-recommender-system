@@ -6,6 +6,7 @@ import requests
 import os
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
+from huggingface_hub import hf_hub_download
 
 
 TMDB_API_KEY = st.secrets["TMDB_API_KEY"]
@@ -95,15 +96,30 @@ def recommend(movie):
 
     return recommended_movies, recommended_movies_posters
 
+
+# Download movie dictionary from Hugging Face
+movie_dict_path = hf_hub_download(
+    repo_id="theakshayx/movie-recommender-assets",
+    filename="movie_dict.pkl"
+)
+
+# Download similarity matrix from Hugging Face
+similarity_path = hf_hub_download(
+    repo_id="theakshayx/movie-recommender-assets",
+    filename="similarity.pkl"
+)
+
+# Load downloaded pickle files
 movies_dict = pickle.load(
-    open('movie_dict.pkl', 'rb')
+    open(movie_dict_path, 'rb')
 )
 
 movies = pd.DataFrame(movies_dict)
 
 similarity = pickle.load(
-    open('similarity.pkl', 'rb')
+    open(similarity_path, 'rb')
 )
+
 
 st.title('Movie Recommender System')
 

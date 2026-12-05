@@ -1,6 +1,8 @@
 .venv/
+venv/
 __pycache__/
 .streamlit/secrets.toml
 .idea/
 *.pyc
-similarity.pkl
+*.pkl
+.env
