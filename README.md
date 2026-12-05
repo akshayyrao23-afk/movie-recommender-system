@@ -34,20 +34,23 @@ The application is built with **Python** and **Streamlit**, and uses precomputed
 
 The following screenshots show recommendations for different selected movies.
 
+
+## 📸 Screenshots
+
 ### Avatar
-![Avatar movie recommendations](screenshots/recommendations-avatar.png)
+![Avatar movie recommendations](./Screenshot%202026-12-05%20110319.png)
 
 ### Spider-Man 3
-![Spider-Man movie recommendations](screenshots/recommendations-spider-man.png)
+![Spider-Man 3 recommendations](./Screenshot%202026-12-05%20110412.png)
 
-### The Chronicles of Narnia: Prince Caspian
-![Narnia movie recommendations](screenshots/recommendations-narnia.png)
+### The Chronicles of Narnia
+![Narnia movie recommendations](./Screenshot%202026-12-05%20110500.png)
 
 ### Brave
-![Brave movie recommendations](screenshots/recommendations-brave.png)
+![Brave movie recommendations](./Screenshot%202026-12-05%20110613.png)
 
 ### Men in Black 3
-![Men in Black movie recommendations](screenshots/recommendations-men-in-black.png)
+![Men in Black 3 recommendations](./Screenshot%202026-12-05%20110641.png)
 
 ## 🧰 Tech Stack
 
